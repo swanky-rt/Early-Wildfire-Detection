@@ -1,0 +1,13 @@
+# Most of these are preinstalled on Google Colab.
+torch
+torchvision
+timm
+ultralytics
+scikit-learn
+pandas
+numpy
+scipy
+matplotlib
+datasets
+pyyaml
+pillow

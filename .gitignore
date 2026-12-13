@@ -1,0 +1,14 @@
+# Data, weights and run outputs live on Google Drive, not in git
+data/
+runs*/
+splits/
+*.zip
+*.pt
+*.pth
+*.npz
+*.npy
+*.csv
+# Notebook and OS clutter
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
